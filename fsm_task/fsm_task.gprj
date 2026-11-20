@@ -6,6 +6,5 @@
     <Device name="GW2A-18C" pn="GW2A-LV18PG256C8/I7">gw2a18c-011</Device>
     <FileList>
         <File path="rtl/name_mealy_fsm.sv" type="file.verilog" enable="1"/>
-        <File path="sim/tb_name_mealy_fsm.sv" type="file.verilog" enable="1"/>
     </FileList>
 </Project>
