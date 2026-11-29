@@ -1,4 +1,4 @@
-DESIGN_NAME=crc_scheme2
+DESIGN_NAME=crc_scheme
 SRC_PATH=../rtl
 
 .PHONY: all synth sim wave clean
